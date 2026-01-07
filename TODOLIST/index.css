@@ -1,0 +1,110 @@
+
+
+.header{
+  
+  
+    background-color: lightpink;
+    margin-bottom: 50px;
+    margin-top: none;
+    position: relative;
+    
+}
+.letra{
+    font-family: papyrus;
+    text-align: center;
+    
+}
+.flor1{
+    position: absolute;
+    width: 30%;
+    left: -140px;
+    top: -20px;
+    
+}
+.flor2{
+    position: absolute;
+    height: auto;
+    width: 400px;
+    margin-left: 1100px;
+    top: -20px;
+    
+
+}
+.cuerpo{
+    overflow-x: hidden;
+}
+.divs{
+    display: flex;
+    gap: 20px;
+  
+ 
+}
+.divs-3{
+
+    height: 300px;
+    width: 600px;
+    border-radius: 20px;
+    background-color: rgb(238, 205, 238);
+    padding: 60px;
+    margin-top: 0px;
+    margin-left: 10px;
+   
+    
+    
+    
+}
+.primer-letra{
+     margin-top: -20px;
+     font-family: papyrus;
+
+}
+ #mensaje, #boton-agregar, #boton-actualizar  {
+    font-family: papyrus;
+  
+}
+
+.medio{
+    width: 300px;
+    height: 40px;
+    font-family: papyrus;
+    border-radius: 20px;
+  
+}
+.descrip-medio{
+    margin-top: 20px;
+    width: 300px;
+    height: 100px;
+    font-family: papyrus;
+    border-radius: 20px;
+}
+#fecha{
+    margin-top: 20px;
+    width: 300px;
+}
+#boton-agregar{
+    margin-top: 30px;
+    margin-right: 60px;
+    width: 120px;
+     background-color: lightpink;
+    border-radius: 20px;
+    
+
+}
+#boton-actualizar{
+    margin-top: 30px;
+    width: 120px;
+     background-color: lightpink;
+    border-radius: 20px;
+    
+
+}
+
+
+#fecha{
+     padding: 8px 12px;
+  font-size: 16px;
+  border: 2px solid #8b5cf6;
+  border-radius: 10px;
+  background-color: #f3e8ff;
+  color: #4c1d95;
+}

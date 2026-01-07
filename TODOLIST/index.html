@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/material_purple.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    
+
+    <title>To Do List</title>
+    
+</head>
+<body class="cuerpo">
+    <section class="first">
+        <header class="header">
+            <img src="./img/completa.png" alt="Flores" class="flor1">
+            <h1 class="letra">Lista de Pendientes </h1>
+            <img src="./img/completa.png" alt="Flores" class="flor2">
+        </header>
+    </section>
+    <section class="divs" >
+        <div class="divs-3" id="agregar-evento">
+            <h2 class="primer-letra" >Agregar Tarea</h2>
+            <input class="medio" type="text" placeholder="Tarea">
+            <textarea class="descrip-medio" name="descripcion" placeholder="Descripcion"></textarea> </textarea>
+            <input class="medio" type="text" id="fecha" name="fecha" placeholder="Agregar Fecha">
+            <button class="botones" id="boton-agregar">Agregar</button>
+            <button class="botones" id="boton-actualizar">Actualizar</button>
+            <p id="mensaje"></p>
+        </div>
+        <div class="divs-3" id="lista">
+
+        </div>
+        <div class="divs-3" id="calendario">
+
+        </div>
+         
+    </section>
+   
+    <script src="inter.js" defer></script>
+</body>
+</html>
